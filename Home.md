@@ -1,7 +1,3 @@
-hugo --gc --minify
+_Pour me contacter chrjeanson@gmail.com_
 
-hugo
-
-https://balades-parisiennes.github.io/blog/
-
-hugo server
+[La bienveillance fait L'Humain](https://fr.wikipedia.org/wiki/Bienveillance)
