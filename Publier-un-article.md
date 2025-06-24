@@ -27,6 +27,9 @@ git clone https://github.com/balades-parisiennes/code.git
 
 # Découvrir le projet :
 1. Dans le dossier \code\content\posts
+
 Ensemble des articles du blog
-1. Dans le dossier \code\script
+
+2. Dans le dossier \code\script
+
 Scripts permettant de gérer le site
