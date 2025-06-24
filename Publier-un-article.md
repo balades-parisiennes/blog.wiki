@@ -33,3 +33,17 @@ Ensemble des articles du blog
 2. Dans le dossier \code\script
 
 Scripts permettant de gérer le site
+
+# Ecrire son premier article :
+1. Créer un nouveau fichier :
+* dans le dossier \code\content\posts
+* le nom entièrement minuscule avec des "-" pour seul caractère séparateur
+* au format .md
+2. Dans le fichier créer [l'entête de l'article](https://github.com/balades-parisiennes/blog/wiki/Header-Article)
+3. Ecrire l'article au format [Markdown](https://github.com/balades-parisiennes/blog/wiki/Tuto-Markdown-:-Les-bases-essentielles)
+4. Ajouter des photos
+
+[Exemple Article](https://github.com/balades-parisiennes/code/blob/master/content/posts/mystere-cleopatre.md?plain=1)
+
+# Tester
+# Déployer sur le site
