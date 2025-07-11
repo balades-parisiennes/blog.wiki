@@ -16,8 +16,9 @@ _Est-ce que la balade nous emporte dès les premiers pas ? Est-elle inattendue, 
 
 ---
 
-**L’Aura**  : Un souffle deux couleurs
-![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) → Colorimétrie, joie de vivre, inspiration 
+**L’Aura**  : Un souffle deux couleurs  
+![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) → Colorimétrie, joie de vivre, inspiration  
+_Est-ce que le lieu irradie de bonnes ondes ? Quelle vibration artistique ou naturelle s’en dégage ?_
 
 | Orchidées | Lecture poétique |
 |--------------|------------------|
@@ -27,8 +28,8 @@ _Est-ce que la balade nous emporte dès les premiers pas ? Est-elle inattendue, 
 | ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) | Une belle lumière, des couleurs qui chantent, un vrai bonheur visuel. On s’y sent vivant. |
 | ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) | Explosion de lumière, harmonie des formes, énergie contagieuse. On a eu envie de danser avec les murs. |
  
-![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) → Tristesse, réflexion, blus  
-_Est-ce que le lieu irradie de bonnes ondes ? Quelle vibration artistique ou naturelle s’en dégage ?_
+![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) → Tristesse, réflexion, bleus  
+_Ce lieu est empreint de tristesse et de mélancolie, en ressortira-t-on grandi ? ?_
 
 | Orchidées | Lecture poétique |
 |--------------|------------------|
