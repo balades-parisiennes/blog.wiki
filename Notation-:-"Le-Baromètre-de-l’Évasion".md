@@ -7,7 +7,7 @@ _Est-ce que la balade nous emporte dès les premiers pas ? Est-elle inattendue, 
 
 
 | Orchidées | Lecture poétique |
-|------------|-------------------------------------|
+|--------------|-------------------------------------|
 | ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) | Un pas… puis l’ennui. On s’est égarés dans le banal. On a regardé notre montre, notre téléphone… et les toilettes. |
 | ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) | Une bonne intention, quelques soubresauts d’intérêt… Mais au fond, on aurait aussi bien pu aller au Franprix. |
 | ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) ![élan](https://github.com/user-attachments/assets/594d3ac7-7658-4025-837c-c52ba879cd9c) | Une belle promenade. Rien de révolutionnaire, mais on a souri. C’est comme un dimanche avec du soleil, sans surprise mais agréable. |
@@ -20,7 +20,7 @@ _Est-ce que la balade nous emporte dès les premiers pas ? Est-elle inattendue, 
 ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) → Colorimétrie, joie de vivre, inspiration 
 
 | Orchidées | Lecture poétique |
-|------------|------------------|
+|--------------|------------------|
 | ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) | Une lumière blafarde, un lieu qui tire la gueule. Le gris domine. On a vu des parkings plus inspirants. |
 | ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) | Une ambiance un peu plate, un décor qui hésite entre terne et tiède. Mais au moins, c’est bien rangé. |
 | ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) ![aura_jaune](https://github.com/user-attachments/assets/fda9b410-7ef8-435b-98e0-d3b03bdf77e2) | C’est joli, c’est doux, c’est bien éclairé. On aurait pu y écrire un poème. |
@@ -31,7 +31,7 @@ _Est-ce que la balade nous emporte dès les premiers pas ? Est-elle inattendue, 
 _Est-ce que le lieu irradie de bonnes ondes ? Quelle vibration artistique ou naturelle s’en dégage ?_
 
 | Orchidées | Lecture poétique |
-|------------|------------------|
+|--------------|------------------|
 | ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) | Un couloir humide, un éclairage au néon, un fond sonore anxiogène. Tristesse grise et mauvais goût. On a perdu foi en l’humanité. |
 | ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) | C’est morne, mais pas inintéressant. Une ambiance froide mais assumée. L’émotion est là, quelque part sous la moquette. |
 | ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) ![aura_bleue](https://github.com/user-attachments/assets/c05b4258-0bfc-49fb-955d-6b3cf45118eb) | Une sobriété touchante. Une poésie discrète. Ce lieu ne cherche pas à plaire, mais il dit quelque chose. |
@@ -48,7 +48,7 @@ _Est-ce que le lieu irradie de bonnes ondes ? Quelle vibration artistique ou nat
 _Est-ce qu’on s’y sent bien ? Est-ce beau, propre, confortable ? L’expérience est-elle soignée ?_
 
 | Orchidées | Lecture poétique |
-|------------|------------------|
+|--------------|------------------|
 | ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) | Ça dépanne, mais on a connu mieux. Un accueil un peu froid, la boutique fait la gueule, et les toilettes… comment dire ? |
 | ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) | Ça commence à sentir un peu la maison. Quelques attentions visibles, mais pas encore de quoi s’envoler. |
 | ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) ![enveloppe_rose](https://github.com/user-attachments/assets/c4c01cf2-6565-41bc-96a4-ca192a6e063d) | On s’y sent bien, le personnel est sympa, la boutique donne envie, et les toilettes sont propres. |
