@@ -11,6 +11,10 @@ Markdown est un langage léger pour écrire du texte formaté facilement. Voici 
 ## Titre niveau 2
 ### Titre niveau 3
 ```
+```retour à la ligne
+Il suffit de terminer sa phrase par deux espace "  "  
+Pour revenir à la ligne
+```
 ## Texte en forme
 ```markdown
 Gras: **texte**
